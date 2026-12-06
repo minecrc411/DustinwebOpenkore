@@ -1,7 +1,25 @@
+# .NET build output
 bin/
 obj/
+.vs/
+TestResults/
+publish/
+
+# Local runtime data
 captures/
 config.json
-.vs/
+DustinWeb.exe.WebView2/
+
+# IDE and local user settings
 *.user
 *.suo
+*.sln.docstates
+
+# Logs and temporary diagnostics
+*.log
+.canvas_debug.txt
+detlog.txt
+wing_capture.txt
+
+# Local backups
+_backup_*/
