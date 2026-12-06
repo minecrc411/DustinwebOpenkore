@@ -4,6 +4,9 @@ obj/
 .vs/
 TestResults/
 publish/
+/DustinWeb.exe
+/KoreSettings.exe
+/DustinBridge.dll
 
 # Local runtime data
 captures/

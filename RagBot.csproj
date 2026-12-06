@@ -9,4 +9,8 @@
     <ImplicitUsings>disable</ImplicitUsings>
     <Nullable>disable</Nullable>
   </PropertyGroup>
+  <ItemGroup>
+    <!-- These are separate utilities or dependencies, not part of RagBot. -->
+    <Compile Remove="DustinBridge.cs;DustinWeb.cs;KoreSettings.cs;tlstest.cs;OpenKore/**/*.cs;Perl32/**/*.cs;_backup_/**/*.cs" />
+  </ItemGroup>
 </Project>

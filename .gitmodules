@@ -1,0 +1,3 @@
+[submodule "OpenKore"]
+	path = OpenKore
+	url = https://github.com/OpenKore/openkore.git
